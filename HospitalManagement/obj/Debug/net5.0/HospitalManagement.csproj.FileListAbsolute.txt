@@ -1,0 +1,16 @@
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.exe
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.deps.json
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.runtimeconfig.json
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.runtimeconfig.dev.json
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.dll
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\ref\HospitalManagement.dll
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\bin\Debug\net5.0\HospitalManagement.pdb
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.csproj.AssemblyReference.cache
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.AssemblyInfoInputs.cache
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.AssemblyInfo.cs
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.csproj.CoreCompileInputs.cache
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.dll
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\ref\HospitalManagement.dll
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.pdb
+C:\Users\Amr Mohamed Hamza\OneDrive\Documents\Aug\HospitalManagementSystem\HospitalManagement\obj\Debug\net5.0\HospitalManagement.genruntimeconfig.cache
